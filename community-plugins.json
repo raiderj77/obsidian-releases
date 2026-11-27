@@ -76928,5 +76928,12 @@
     "author": "Ashly Lorenzana",
     "description": "Assign Unicode symbols and emoji to keys and insert them directly into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "monapdx/Obsidian-Symbol-Keyboard"
+  },
+  {
+    "id": "one-click-vault-export",
+    "name": "One-Click Vault Export",
+    "author": "Your Friendly Developer",
+    "description": "Export a folder or your whole vault into one DOCX or one print-ready HTML file. Backlinks become working internal links, images are embedded, no Pandoc or LaTeX needed.",
+    "repo": "raiderj77/one-click-vault-export"
   }
 ]
