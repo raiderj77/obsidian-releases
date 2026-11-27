@@ -76690,5 +76690,12 @@
     "author": "Giljae Joo",
     "description": "Sync your vault across desktop and mobile through a private GitHub repo you choose. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "giljae/obsidian-github-sync"
+  },
+  {
+    "id": "argument-library",
+    "name": "Argument Library",
+    "author": "Argument Library contributors",
+    "description": "Browse 240 original academic writing patterns by section and purpose, preview them, and insert them into an editable note. Works offline.",
+    "repo": "raiderj77/obsidian-argument-library"
   }
 ]
