@@ -76928,5 +76928,12 @@
     "author": "Ashly Lorenzana",
     "description": "Assign Unicode symbols and emoji to keys and insert them directly into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "monapdx/Obsidian-Symbol-Keyboard"
+  },
+  {
+    "id": "boardflow-kanban",
+    "name": "Boardflow Kanban",
+    "author": "Boardflow contributors",
+    "description": "A maintained Kanban board for your notes. Opens existing Kanban plugin board files as-is, with no migration: your boards stay plain Markdown.",
+    "repo": "raiderj77/boardflow-kanban"
   }
 ]
